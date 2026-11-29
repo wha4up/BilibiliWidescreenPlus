@@ -6,7 +6,7 @@
 
 [![适用站点](https://img.shields.io/badge/Site-bilibili.com-fb7299)](https://www.bilibili.com)
 [![许可证](https://img.shields.io/badge/License-MIT-green)](https://opensource.org/licenses/MIT)
-[![安装](https://img.shields.io/badge/Install-B站宽屏+-00A1D6)](./BilibiliWidescreenPlus.user.js)
+[![安装](https://img.shields.io/badge/Install-B站宽屏+-00A1D6)](https://raw.githubusercontent.com/wha4up/BilibiliWidescreenPlus/main/BilibiliWidescreenPlus.user.js)
 
 </div>
 
