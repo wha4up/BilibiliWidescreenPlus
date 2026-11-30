@@ -1,6 +1,6 @@
 <div align="center">
 
-![LOGO](docs/LOGO.webp)
+![LOGO](https://raw.githubusercontent.com/wha4up/BilibiliWidescreenPlus/main/docs/LOGO.webp)
 
 # B站宽屏+ (Bilibili Widescreen Plus)
 
@@ -14,7 +14,7 @@
 
 <div align="center">
 
-![UI diagram](docs/ui-diagram.svg)
+![UI diagram](https://raw.githubusercontent.com/wha4up/BilibiliWidescreenPlus/main/docs/ui-diagram.svg)
 
 </div>
 
