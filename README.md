@@ -68,7 +68,7 @@
 
 ## 📥 安装与使用
 
-1. **安装**：请确保浏览器已安装用户脚本管理器（如 **Violentmonkey** 或 **Tampermonkey**），然后安装[本脚本](https://greasyfork.org/zh-CN/scripts/492413-b%E7%AB%99%E8%87%AA%E5%8A%A8%E5%AE%BD%E5%B1%8F%E5%A2%9E%E5%BC%BA%E7%89%88)。
+1. **安装**：请确保浏览器已安装用户脚本管理器（如 **Violentmonkey** 或 **Tampermonkey**），然后安装[本脚本](https://raw.githubusercontent.com/wha4up/BilibiliWidescreenPlus/main/BilibiliWidescreenPlus.user.js)。
 2. **生效**：打开支持的 B 站播放页即可使用。
 3. **操作**：
    * **切换内容**：点击播放器右侧顶部的 Tab 图标切换评论 / 信息 / 视频 / 弹幕。
